@@ -1,5 +1,6 @@
 
-/* CONFIGURAÇÕES GERAIS */
+
+/* CONFIGURAÇÃO GERAL */
 * {
     margin: 0;
     padding: 0;
@@ -7,26 +8,27 @@
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #080e20;
-    color: white;
+    font-family: "Arial", sans-serif;
+    background: linear-gradient(135deg, #ffc0d9, #ffe4ef, #ffb6d5);
+    color: #8f315b;
 }
 
 /* CABEÇALHO */
 .cabecalho {
-    background: linear-gradient(90deg, #061b49, #123c80);
+    background-color: #ff8fbd;
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 20px 50px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 4px 12px rgba(160, 50, 100, 0.2);
+    border-bottom: 4px solid white;
 }
 
 .cabecalho h1 {
     font-size: 38px;
-    color: #ffffff;
+    color: white;
     letter-spacing: 2px;
-    text-shadow: 2px 2px 5px #000;
+    text-shadow: 2px 2px 4px #d94f91;
 }
 
 .cabecalho img {
@@ -35,44 +37,63 @@ body {
     object-fit: contain;
 }
 
-/* ÁREA PRINCIPAL */
+/* ÁREA DOS FILMES */
 main {
-    padding: 40px 30px;
+    padding: 40px 25px;
 }
 
 .Filmes {
     display: flex;
+    flex-direction: row;
     justify-content: center;
     align-items: stretch;
-    flex-wrap: wrap;
-    gap: 30px;
+    flex-wrap: nowrap;
+    gap: 25px;
+    overflow-x: auto;
+    padding: 15px 10px 25px;
 }
 
-/* CARTÕES DOS FILMES E SÉRIES */
+/* CARTÕES DOS FILMES */
 .Filme-1,
 .Filme-2,
 .Série-1 {
-    background-color: #14264a;
+    background-color: #fff7fb;
     width: 300px;
+    min-width: 300px;
     padding: 20px;
-    border-radius: 15px;
+    border: 3px solid #ff9fc7;
+    border-radius: 25px;
     text-align: center;
-    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 6px 15px rgba(190, 70, 125, 0.2);
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
+/* ORDEM DOS FILMES */
+.Série-1 {
+    order: 1;
+}
+
+.Filme-1 {
+    order: 2;
+}
+
+.Filme-2 {
+    order: 3;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
 .Filme-1:hover,
 .Filme-2:hover,
 .Série-1:hover {
     transform: translateY(-8px);
-    box-shadow: 0 10px 25px rgba(0, 140, 255, 0.3);
+    box-shadow: 0 10px 25px rgba(220, 80, 145, 0.3);
 }
 
 /* TÍTULOS */
 .Filme-1 h2,
 .Filme-2 h3,
 .Série-1 h4 {
-    color: #70c8ff;
+    color: #ed65a1;
     font-size: 24px;
     margin-bottom: 15px;
 }
@@ -84,7 +105,8 @@ main {
     width: 100%;
     height: 350px;
     object-fit: cover;
-    border-radius: 10px;
+    border-radius: 18px;
+    border: 3px solid #ffc0d9;
     margin-bottom: 15px;
 }
 
@@ -92,25 +114,26 @@ main {
 .sinopse-1,
 .sinopse-2,
 .sinopse-3 {
-    color: #e0e6f0;
+    color: #87415f;
     font-size: 14px;
-    line-height: 1.6;
+    line-height: 1.7;
     text-align: justify;
 }
 
 /* RODAPÉ */
 .rodapé {
-    background-color: #06152e;
+    background-color: #ff8fbd;
     padding: 25px;
     text-align: center;
     margin-top: 40px;
-    border-top: 2px solid #174b91;
+    border-top: 4px solid white;
 }
 
 .rodapé p {
-    color: #ffffff;
-    font-size: 15px;
+    color: white;
+    font-size: 16px;
     margin-bottom: 15px;
+    font-weight: bold;
 }
 
 .imagem-disney {
@@ -125,7 +148,7 @@ main {
     transform: scale(1.15);
 }
 
-/* RESPONSIVIDADE */
+/* CELULARES */
 @media (max-width: 768px) {
     .cabecalho {
         padding: 20px;
@@ -136,19 +159,11 @@ main {
     }
 
     main {
-        padding: 25px 15px;
+        padding: 20px 10px;
     }
 
     .Filmes {
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .Filme-1,
-    .Filme-2,
-    .Série-1 {
-        width: 100%;
-        max-width: 350px;
+        justify-content: flex-start;
     }
 }
 
