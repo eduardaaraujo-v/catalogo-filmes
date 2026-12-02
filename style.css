@@ -1,13 +1,163 @@
-body{
-    background-color: rgb(1, 22, 18);
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-.cabecalho{
-    margin-bottom: 0px;
-display: flex;
-justify-content: space-ground;
-aling-items: center;
-border: 2px solid green;
-background-image: url(wp9212011.jpg);
-background-size: cover;
-background-position: 50% 75%;
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #080e20;
+    color: white;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    background: linear-gradient(90deg, #061b49, #123c80);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.cabecalho h1 {
+    font-size: 38px;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.cabecalho img {
+    width: 100px;
+    height: 80px;
+    object-fit: contain;
+}
+
+/* ÁREA PRINCIPAL */
+main {
+    padding: 40px 30px;
+}
+
+.Filmes {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+/* CARTÕES DOS FILMES E SÉRIES */
+.Filme-1,
+.Filme-2,
+.Série-1 {
+    background-color: #14264a;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.Filme-1:hover,
+.Filme-2:hover,
+.Série-1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0, 140, 255, 0.3);
+}
+
+/* TÍTULOS */
+.Filme-1 h2,
+.Filme-2 h3,
+.Série-1 h4 {
+    color: #70c8ff;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+/* IMAGENS */
+.imagem-fime-1,
+.imagem-filme-2,
+.imagem-série-1 {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* SINOPSES */
+.sinopse-1,
+.sinopse-2,
+.sinopse-3 {
+    color: #e0e6f0;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* RODAPÉ */
+.rodapé {
+    background-color: #06152e;
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+    border-top: 2px solid #174b91;
+}
+
+.rodapé p {
+    color: #ffffff;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.imagem-disney {
+    width: 75px;
+    height: 55px;
+    object-fit: contain;
+    margin: 5px 10px;
+    transition: transform 0.3s;
+}
+
+.imagem-disney:hover {
+    transform: scale(1.15);
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+    .cabecalho {
+        padding: 20px;
+    }
+
+    .cabecalho h1 {
+        font-size: 28px;
+    }
+
+    main {
+        padding: 25px 15px;
+    }
+
+    .Filmes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .Filme-1,
+    .Filme-2,
+    .Série-1 {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 400px) {
+    .cabecalho h1 {
+        font-size: 23px;
+    }
+
+    .cabecalho img {
+        width: 75px;
+    }
 }
